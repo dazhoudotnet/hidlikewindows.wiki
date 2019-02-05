@@ -1,1 +1,5 @@
-Welcome to the hidlikewindows wiki!
+# 准备:
+
+# 安装:
+
+# 使用:
